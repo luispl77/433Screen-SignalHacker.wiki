@@ -1,0 +1,10 @@
+#Currently working on: 
+
+Fixing the Record/Replay function. It records the signal completely only half the time. I started using interrupt based recording. 
+
+#Next: 
+
+- Implement EEPROM for storing settings after power off;
+- Change how fast the frequency (and other settings) can be changed: after 3 seconds of holding the increment/decrement, increase order of increment;
+- Add more signal jamming modes other than constant wave: add jamming with, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active;
+- Implement SD card functionality for storing signals;
