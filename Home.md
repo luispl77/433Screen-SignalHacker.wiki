@@ -1,6 +1,7 @@
 # Currently working on: 
 
 - Implement EEPROM for storing settings after power off;
+(TODO: while developing this I realized I need to make some major changes to the way settings are stored, related to the RFM library.)
 
 # Next: 
 
