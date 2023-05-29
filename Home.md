@@ -1,8 +1,8 @@
-#Currently working on: 
+# Currently working on: 
 
 Fixing the Record/Replay function. It records the signal completely only half the time. I started using interrupt based recording. 
 
-#Next: 
+# Next: 
 
 - Implement EEPROM for storing settings after power off;
 - Change how fast the frequency (and other settings) can be changed: after 3 seconds of holding the increment/decrement, increase order of increment;
