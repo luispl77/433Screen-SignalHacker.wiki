@@ -1,15 +1,20 @@
 # Currently working on: 
 
-- Implement EEPROM for storing settings after power off;
-(TODO: while developing this I realized I need to make some major changes to the way settings are stored, related to the RFM library, There needs to be a way to access settings seaminglessly)
+- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active;
 
 # Next: 
 
-- Change how fast the frequency (and other settings) can be changed: after 3 seconds of holding the increment/decrement, increase order of increment;
-- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active;
-- Implement SD card functionality for storing signals;
-- make recording more accurate (interrupt is taking ~10 us to execute each time I think)
+- clean up code, remove custom RC car modes, etc;
+- make recording more accurate (interrupt is taking ~10 us to execute each time I think. probably will require using esp32 timers.)
+- get spectrum analyser working properly;
+- change receiver config to include the RSSI and LED measures (maybe use interrupt);
+- Implement SD card functionality for storing signals (file explorer, flipper zero format);
 
 # Done
 
-Fixing the Record/Replay function. It records the signal completely only half the time. I started using interrupt based recording. (done)
+- Fixing the Record/Replay function. It records the signal completely only half the time. I started using interrupt based recording. (done)
+
+- Implement EEPROM for storing settings after power off;
+(TODO: while developing this I realized I need to make some major changes to the way settings are stored, related to the RFM library, There needs to be a way to access settings seaminglessly) (done)
+
+- Change how fast the frequency (and other settings) can be changed: after 3 seconds of holding the increment/decrement, increase order of increment; (done)
