@@ -1,13 +1,11 @@
 # Currently working on: 
 
-- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active;
+- change receiver config to include the RSSI and LED measures (maybe use interrupt for LED, second core for RSSI display);
 
 # Next
 
-- clean up code, remove custom RC car modes, etc;
-- make recording more accurate (interrupt is taking ~10 us to execute each time I think. probably will require using esp32 timers.)
 - get spectrum analyser working properly;
-- change receiver config to include the RSSI and LED measures (maybe use interrupt);
+- make recording more accurate (interrupt is taking ~10 us to execute each time I think. probably will require using esp32 timers.)
 - Implement SD card functionality for storing signals (file explorer, flipper zero format);
 
 # Done
@@ -18,3 +16,7 @@
 (TODO: while developing this I realized I need to make some major changes to the way settings are stored, related to the RFM library, There needs to be a way to access settings seaminglessly) (done)
 
 - Change how fast the frequency (and other settings) can be changed: after 3 seconds of holding the increment/decrement, increase order of increment; (done)
+
+- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active; (addes square wave, need to add packet and sweep mode)
+
+- - clean up code, remove custom RC car modes, etc; (done)
