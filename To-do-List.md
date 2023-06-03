@@ -19,4 +19,4 @@
 
 - Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active; (addes square wave, need to add packet and sweep mode)
 
-- - clean up code, remove custom RC car modes, etc; (done)
+- clean up code, remove custom RC car modes, etc; (done)
