@@ -1,9 +1,10 @@
 # Currently working on: 
 
-- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active; This will need a restructuring of the code in "JAMMING"
+- fix the EEPROM first boot 
 
 # Next
 
+- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active; This will need a restructuring of the code in "JAMMING"
 - get spectrum analyser working properly;
 - make recording more accurate (interrupt is taking ~10 us to execute each time I think. probably will require using esp32 timers.)
 - Implement SD card functionality for storing signals (file explorer, flipper zero format);
