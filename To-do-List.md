@@ -1,6 +1,6 @@
 # Currently working on: 
 
-- change receiver config to include the RSSI and LED measures (maybe use interrupt for LED, second core for RSSI display);
+- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active;
 
 # Next
 
@@ -17,6 +17,6 @@
 
 - Change how fast the frequency (and other settings) can be changed: after 3 seconds of holding the increment/decrement, increase order of increment; (done)
 
-- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active; (addes square wave, need to add packet and sweep mode)
-
 - clean up code, remove custom RC car modes, etc; (done)
+
+- change receiver config to include the RSSI and LED measures (maybe use interrupt for LED, second core for RSSI display); (done, without second core, maybe later)
