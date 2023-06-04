@@ -1,6 +1,6 @@
 # Currently working on: 
 
-- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active;
+- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active; This will need a restructuring of the code in "JAMMING"
 
 # Next
 
