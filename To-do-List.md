@@ -1,6 +1,6 @@
 # Currently working on: 
 
-- fix the EEPROM first boot 
+- try to use second core to update the RSSI value in Receiver Config
 
 # Next
 
@@ -21,3 +21,5 @@
 - clean up code, remove custom RC car modes, etc; (done)
 
 - change receiver config to include the RSSI and LED measures (maybe use interrupt for LED, second core for RSSI display); (done, without second core, maybe later)
+
+- fix the EEPROM first boot (done, added a byte to address 50 that tells the program to write the default values if it is the first time booting and the EEPROM is empty)
