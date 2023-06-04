@@ -23,3 +23,8 @@
 - change receiver config to include the RSSI and LED measures (maybe use interrupt for LED, second core for RSSI display); (done, without second core, maybe later)
 
 - fix the EEPROM first boot (done, added a byte to address 50 that tells the program to write the default values if it is the first time booting and the EEPROM is empty)
+
+
+## Feature ideas
+These are some ideas that come about when trying to hack devices
+- Add a way to determine the bit rate of a signal, to more effectively jam the signal with a packet with correct bitrate;
