@@ -2,9 +2,11 @@ This device uses the RFM69HW Hope RF modules, which have a maximum of +20dBm pow
 and they come with a matching network for either 433/315 MHz, 868 MHz or 915 MHz bands, so you need to make sure to buy the correct one for your country's frequency band (US is 315 MHz, Europe 433 MHz, and some places in Asia use 868 or 915 MHz).
 The device can support two RFM69HW modules, to enable full-duplex hacking (for RollJam attacks for example, which is not yet implemented). The two modules are refered in the code as "Receiver" and "Transmitter", which are the modules in the front and back of the device, respectively. This is because the module on the front does all the receiving but also replaying, but the module on the back only does all of the signal jamming and no receiving.
 # Features:
-## Signal jammer
-Activate a continuous wave of the frequency of choosing and select also the power output, 5-20dBm.
-Activate a square wave of the frequency of choosing and select also the power output, 5-20dBm.
+## Signal Jammer
+- Send Constant Wave: Activate a continuous wave of the frequency of choosing and select also the power output, 5-20dBm.
+- Send Square Wave: Activate a square wave of the frequency of choosing and select also the power output, 5-20dBm. Default value for the frequency is 2500Hz, which corresponds with 400 us ON period, which is a common bit rate for signals.
+### Transmitter Config
+Configure the frequency of the signal jammer.
 
 ## Receive/Replay
 Record raw signals to RAM (maximum of 10000 pulses), and replay them.
