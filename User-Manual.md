@@ -10,19 +10,21 @@ The device can support two RFM69HW modules, to enable full-duplex hacking (for R
 ### Transmitter Config
 Configure the frequency of the signal jammer.
 
+
 ## Receive/Replay
 ### Record/Replay
 Record raw signals to RAM (maximum of 10000 pulses), and replay them.
 ### Receiver Config
 Configure frequency, threshold, bandwidth, gain, modulation and deviation.
-- This function has the RSSI value updating on screen in real-time, to easily see the performance of the receiver while changing frequency, bandwidth, modulation, etc.
-- While in Replay/Store, the On-Board LED of the ESP32 is showing the real-time demodulator output of the radio: ON if the 255-RSSI > threshold, OFF otherwise.
+This function has the RSSI value updating on screen in real-time, to easily see the performance of the receiver while changing frequency, bandwidth, modulation, etc.
+While in Replay/Store, the On-Board LED of the ESP32 is showing the real-time demodulator output of the radio: ON if the 255-RSSI > threshold, OFF otherwise.
 
 ### Graphic Analyzer
 This mode draws a line continuously (like an oscilloscope) representing the demodulator output of the receiver. It is useful to see how long a signal is, although the drawing at the moment is quite slow, so sometimes you might just see a pixel per signal. 
 
 ### Spectrum Analyzer
 This mode sweeps the frequency of the receiver very fast across a range, to determine which frequency has the highest energy (RSSI), effectively estimating the frequency of the wave being received.
+
 
 ## Custom Modes
 This is custom written code, for custom functionality.
