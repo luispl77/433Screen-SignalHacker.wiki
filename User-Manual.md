@@ -6,7 +6,7 @@ The device can support two RFM69HW modules, to enable full-duplex hacking (for R
 Activate a continuous wave of the frequency of choosing and select also the power output, 5-20dBm.
 Activate a square wave of the frequency of choosing and select also the power output, 5-20dBm.
 
-## Replay/Store
+## Receive/Replay
 Record raw signals to RAM (maximum of 10000 pulses), and replay them.
 
 ## Receiver Config
