@@ -8,7 +8,7 @@ The device can support two RFM69HW modules, to enable full-duplex hacking (for R
 ### Send Square Wave
  Activate a square wave of the frequency of choosing and select also the power output, 5-20dBm. Default value for the frequency is 2500Hz, which corresponds with 400 us ON period, which is a common bit rate for signals.
 ### Transmitter Config
-Configure the frequency of the signal jammer.
+Configure the frequency of the signal jammer.  
 
 
 ## Receive/Replay
@@ -23,7 +23,7 @@ While in Replay/Store, the On-Board LED of the ESP32 is showing the real-time de
 This mode draws a line continuously (like an oscilloscope) representing the demodulator output of the receiver. It is useful to see how long a signal is, although the drawing at the moment is quite slow, so sometimes you might just see a pixel per signal. 
 
 ### Spectrum Analyzer
-This mode sweeps the frequency of the receiver very fast across a range, to determine which frequency has the highest energy (RSSI), effectively estimating the frequency of the wave being received.
+This mode sweeps the frequency of the receiver very fast across a range, to determine which frequency has the highest energy (RSSI), effectively estimating the frequency of the wave being received.  
 
 
 ## Custom Modes
