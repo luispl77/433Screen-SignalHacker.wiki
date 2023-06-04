@@ -9,8 +9,8 @@ The device can support two RFM69HW modules, to enable full-duplex hacking (for R
  Activate a square wave of the frequency of choosing and select also the power output, 5-20dBm. Default value for the frequency is 2500Hz, which corresponds with 400 us ON period, which is a common bit rate for signals.
 ### Transmitter Config
 Configure the frequency of the signal jammer.  
-
-
+  
+  
 ## Receive/Replay
 ### Record/Replay
 Record raw signals to RAM (maximum of 10000 pulses), and replay them.
@@ -24,8 +24,8 @@ This mode draws a line continuously (like an oscilloscope) representing the demo
 
 ### Spectrum Analyzer
 This mode sweeps the frequency of the receiver very fast across a range, to determine which frequency has the highest energy (RSSI), effectively estimating the frequency of the wave being received.  
-
-
+  
+  
 ## Custom Modes
 This is custom written code, for custom functionality.
 ### Tesla door
