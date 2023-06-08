@@ -5,5 +5,4 @@ Version 1.1 (June 8th, 2023)
 - Added two additional jamming modes: Square wave (send a frequency configurable square wave) and Sweep (configure a frequency sweep range and sweep as quickly as possible).
 - Changed entire code "UI.x" prefix to use the static object (please update UI1306LPL library)
 
-Version 1.0 (June 8th, 2023)
-the commit 4b3e1a7c789bbb659b2f23d6195302732f97b801
+[Version 1.0](https://github.com/luispl77/433Screen-SignalHacker/commit/4b3e1a7c789bbb659b2f23d6195302732f97b801) (June 8th, 2023)
