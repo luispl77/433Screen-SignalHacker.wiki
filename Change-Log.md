@@ -1,4 +1,3 @@
-# Change Log
 Here you can check for new versions and features added recently. **Please update all libraries (RFM69LPL and UI1306LPL) to make sure you can compile the firmware correctly**.
 
 
