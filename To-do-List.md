@@ -1,6 +1,6 @@
 # Currently working on: 
 
-- update entire code to use static UI.x object (new UI1306LPL version)
+
 
 # Next
 
@@ -9,6 +9,8 @@
 - Implement SD card functionality for storing signals (file explorer, flipper zero format);
 
 # Done
+
+- update entire code to use static UI.x object (new UI1306LPL version) (Done)
 
 - add pulse changing edge count in Receiver Config, to keep track of past incoming data. (Done, removed LED interrupt, this is much better)
 
