@@ -6,4 +6,4 @@ Version 1.1 (June 8th, 2023)
 - Changed entire code "UI.x" prefix to use the static object (please update UI1306LPL library)
 
 Version 1.0 (June 8th, 2023)
-commit 4b3e1a7c789bbb659b2f23d6195302732f97b801
+the commit 4b3e1a7c789bbb659b2f23d6195302732f97b801
