@@ -3,12 +3,11 @@ and they come with a matching network for either 433/315 MHz, 868 MHz or 915 MHz
 The device can support two RFM69HW modules, to enable full-duplex hacking (for RollJam attacks for example, which is not yet implemented). The two modules are refered in the code as "Receiver" and "Transmitter", which are the modules in the front and back of the device, respectively. This is because the module on the front does all the receiving but also replaying, but the module on the back only does all of the signal jamming and no receiving.
 # Features:
 ## Signal Jammer
-### Send Constant Wave
- Activate a continuous wave of the frequency of choosing and select also the power output, 5-20dBm.
-### Send Square Wave
- Activate a square wave of the frequency of choosing and select also the power output, 5-20dBm. Default value for the frequency is 2500Hz, which corresponds with 400 us ON period, which is a common bit rate for signals.
-### Transmitter Config
-Configure the frequency of the signal jammer.  
+### Jam
+ Activates the jamming wave, with ability to change parameters (depending on the jamming mode).
+
+### Jammer Config
+Configure the frequency, power, modulation, deviation, and MODE of the signal jammer. There are 3 different modes: Constant wave, which sends a simple continuous wave at the specified frequency, power, etc; Square wave, which is the same but sends a square wave at the desired frequency (2500 Hz by default); Sweep Mode, which sweeps a desired frequency range, as fast as possible, backwards and forwards contiguously, covering a wider band of frequencies.
   
   
 ## Receive/Replay
