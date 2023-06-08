@@ -1,6 +1,6 @@
 # Currently working on: 
 
-- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active; This will need a restructuring of the code in "JAMMING"
+- add pulse changing edge count in Receiver Config, to keep track of past incoming data.
 
 # Next
 
@@ -9,6 +9,9 @@
 - Implement SD card functionality for storing signals (file explorer, flipper zero format);
 
 # Done
+
+- Add more signal jamming modes other than constant wave: add jamming with square wave, add jamming with a packet, be able to change between FSK/OOK, add mode to sweep frequencies while the jamming signal is active; This will need a restructuring of the code in "JAMMING" (Done)
+
 
 - Fixing the Record/Replay function. It records the signal completely only half the time. I started using interrupt based recording. (done)
 
