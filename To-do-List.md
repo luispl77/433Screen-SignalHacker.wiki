@@ -1,10 +1,10 @@
 # Currently working on: 
 
-
+- get spectrum analyser working properly;
 
 # Next
 
-- get spectrum analyser working properly;
+- get graphical analyzer working well, fix grammar too;
 - make recording more accurate (interrupt is taking ~10 us to execute each time I think. probably will require using esp32 timers.)
 - Implement SD card functionality for storing signals (file explorer, flipper zero format);
 
