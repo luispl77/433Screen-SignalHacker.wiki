@@ -3,6 +3,7 @@
 - get spectrum analyser working properly;
 
 # Next
+- fix jamming stops working 
 - add noise filter to FSK recording
 - modify record/replay function to start recording on a button press and not a hold
 - get graphical analyzer working well, fix grammar too;
