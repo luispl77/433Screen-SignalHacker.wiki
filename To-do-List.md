@@ -4,6 +4,7 @@
 
 # Next
 
+- modify record/replay function to start recording on a button press and not a hold
 - get graphical analyzer working well, fix grammar too;
 - make recording more accurate (interrupt is taking ~10 us to execute each time I think. probably will require using esp32 timers.)
 - Implement SD card functionality for storing signals (file explorer, flipper zero format);
