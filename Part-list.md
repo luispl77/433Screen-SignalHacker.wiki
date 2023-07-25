@@ -11,6 +11,7 @@ Alternatively, you can find the project files in the "HARDWARE" folder, and uplo
 https://www.aliexpress.com/item/1005005564949759.html?spm=a2g0o.productlist.main.3.3a1f7404VXPdu3&algo_pvid=b0ce41a5-6670-4f95-b3eb-71153394459e&algo_exp_id=b0ce41a5-6670-4f95-b3eb-71153394459e-1&pdp_npi=3%40dis%21EUR%2114.48%216.8%21%21%2115.66%21%21%40212243c316903023381698401d0bfb%2112000033570006445%21sea%21PT%21888150602&curPageLogUid=xd20432naP3X
 
 - RFM69HW (you can buy one or two for full duplex possibilities)
+https://www.aliexpress.com/item/1005001650910899.html?spm=a2g0o.productlist.main.3.56ec4417AYLkuB&algo_pvid=d93d763e-6b9a-4013-ac8e-63ddc8830550&algo_exp_id=d93d763e-6b9a-4013-ac8e-63ddc8830550-1&pdp_npi=3%40dis%21EUR%213.07%212.7%21%21%213.32%21%21%402102191b16903026338342497d0775%2112000016983564704%21sea%21PT%21888150602&curPageLogUid=4F8t8rPTdkpV
 
 - OLED I2C display (be aware of the pin order on the PCB and the module you buy, they must be the same: VDD-GND-SCL-SDA)
 https://www.aliexpress.com/item/1005003484018034.html?spm=a2g0o.order_list.order_list_main.180.21ef1802hDTqoj
